@@ -1,0 +1,55 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# =========================
+# Django
+# =========================
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# If using collectstatic
+static/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# =========================
+# Migrations (если нужно игнорировать)
+# =========================
+# */migrations/*
+# !*/migrations/__init__.py
+
+# =========================
+# Pytest / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Docker (если используешь)
+# =========================
+*.pid
+*.sock
